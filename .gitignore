@@ -1,0 +1,58 @@
+# ------------------------------------------------------------ lokalne
+sourceme.local.sh
+.vscode/
+.idea/
+*.swp
+*~
+
+# ------------------------------------------------------------ Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# ------------------------------------------------------------ symulacja (RTL/scripts/run_sim.sh)
+RTL/work/
+xsim.dir/
+.Xil/
+*.jou
+*.log
+*.pb
+*.wdb
+*.vcd
+*.fst
+
+# ------------------------------------------------------------ Vivado
+# Projekt jest generowany: Vivado/scripts/create_project.tcl -> Vivado/build/
+Vivado/build/
+# stary, recznie utworzony projekt (zastapiony skryptami)
+Vivado/pynq_ad2/
+*.str
+*.backup.*
+vivado*.html
+vivado*.xml
+
+# ------------------------------------------------------------ aplikacja
+app/fftfreq/fftfreq
+*.o
+
+# zrzuty z plytki / XSDB
+fft_in.bin
+fft_out.bin
+
+# ------------------------------------------------------------ PetaLinux (Linux/fft_plnx)
+# build i wyniki
+Linux/fft_plnx/build/
+Linux/fft_plnx/images/
+Linux/fft_plnx/pre-built/
+Linux/fft_plnx/components/yocto/
+Linux/fft_plnx/components/plnx_workspace/
+Linux/fft_plnx/.petalinux/*
+!Linux/fft_plnx/.petalinux/metadata
+# odtwarzane z XSA przy petalinux-config --get-hw-description
+Linux/fft_plnx/project-spec/hw-description/
+# generowane przez petalinux-config (zawieraja sciezki bezwzgledne)
+Linux/fft_plnx/project-spec/configs/configs/
+Linux/fft_plnx/project-spec/configs/rootfsconfigs/Kconfig
+Linux/fft_plnx/project-spec/configs/*.old
+Linux/fft_plnx/project-spec/configs/gen-machineconf.log*
+Linux/fft_plnx/project-spec/configs/.statistics

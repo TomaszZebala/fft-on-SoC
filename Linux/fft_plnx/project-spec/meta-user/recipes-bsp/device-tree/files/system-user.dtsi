@@ -1,0 +1,10 @@
+/include/ "system-conf.dtsi"
+/ {
+};
+
+/* PS-XADC (sterownik iio xilinx-xadc) przestawia sekwencer XADC na kanaly
+ * wewnetrzne (temp, VCC...), co psuje akwizycje z PL przez DRP.
+ * XADC obsluguje wylacznie logika w PL. */
+&adc {
+	status = "disabled";
+};
